@@ -6,7 +6,7 @@
 * CrazyFeet.crazysmoke - /crazysmoke
 * CrazyFeet.crazymagic - /crazymagic
 * CrazyFeet.crazypearl - /crazypearl
-* CrazyFeet.crazyfireother - /crazyfire <PlayerName>
+* CrazyFeet.crazyfireother - /crazyfire <<PlayerName>>
 * CrazyFeet.crazysmokeother - /crazysmoke <PlayerName>
 * CrazyFeet.crazypearlother - /crazypearl <PlayerName>
 * CrazyFeet.crazymagicother - /crazymagic <PlayerName>
