@@ -1,5 +1,5 @@
 ### Command's for CrazyFeet
-
+/crazymenu - to display all particle in a nice gui
 * /crazyfire - Walk on fire!
 * /crazysmoke - Walk on smoke!
 * /crazymagic - Walk on potion splashes!
