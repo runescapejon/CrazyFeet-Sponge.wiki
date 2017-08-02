@@ -10,6 +10,20 @@
 * CrazyFeet.crazyheart - /crazyheart
 * CrazyFeet.crazywitch - /crazywitch
 * CrazyFeet.crazynote - /crazynote
+* crazyfeet.crazyfirehead - /crazyfirehead
+* crazyfeet.crazysmokehead - /crazysmokehead
+* crazyfeet.crazypearlhead - /crazypearlhead
+* crazyfeet.crazymagichead - /crazymagichead
+* crazyfeet.crazyhearthead - /crazyhearthead
+* crazyfeet.crazywitchhead - /crazywitchhead
+* crazyfeet.crazynotehead - /crazynotehead
+* CrazyFeet.crazynoteheadother - /crazynotehead (PlayerName)
+* CrazyFeet.crazywitchheadother - /crazywitchhead (PlayerName)
+* CrazyFeet.crazyheartheadother - /crazyhearthead (PlayerName)
+* CrazyFeet.crazymagicheadother - /crazymagichead (PlayerName)
+* CrazyFeet.crazypearlheadother - /crazypearlhead (PlayerName)
+* CrazyFeet.crazysmokeheadother - /crazysmokehead (PlayerName)
+* CrazyFeet.crazyfireheadother - /crazyfirehead (PlayerName)
 * CrazyFeet.crazyfireother - /crazyfire (PlayerName)
 * CrazyFeet.crazysmokeother - /crazysmoke (PlayerName)
 * CrazyFeet.crazypearlother - /crazypearl (PlayerName)
