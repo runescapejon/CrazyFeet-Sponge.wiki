@@ -1,5 +1,6 @@
 ## Permission Node for CrazyFeet
 
+* crazyfeet.reload - /crazyfeetreload
 * crazyfeet.crazygui - /crazymenu
 * CrazyFeet.admin - /crazyfeet admin
 * CrazyFeet.crazyfeet - /crazyfeet
