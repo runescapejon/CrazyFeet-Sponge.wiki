@@ -11,6 +11,7 @@
 * CrazyFeet.crazyheart - /crazyheart
 * CrazyFeet.crazywitch - /crazywitch
 * CrazyFeet.crazynote - /crazynote
+* crazyfeet.crazydisable - /crazydisable
 * crazyfeet.crazyfirehead - /crazyfirehead
 * crazyfeet.crazysmokehead - /crazysmokehead
 * crazyfeet.crazypearlhead - /crazypearlhead
