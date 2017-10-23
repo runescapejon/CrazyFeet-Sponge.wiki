@@ -1,5 +1,15 @@
 ### Command's for CrazyFeet
 /crazymenu - to display all particle in a nice gui
+* /crazybluehelix - have a nice helix effects with blue color
+* /crazybrownhelix - have a nice helix effects with brown color
+* /crazyredhelix - have a nice helix effects with red color
+* /crazyyellowhelix - have a nice helix effects with yellow color
+* /crazypurplehelix - have a nice helix effects with purple color
+* /crazywhitehelix - have a nice helix effects with white color
+* /crazyorangehelix - have a nice helix effects with orange color
+* /crazygreenhelix - have a nice helix effects with green color
+* /crazyglobe - have a nice orb/globe effect!
+* /crazystorm - have a storm effect above you, make it rain!
 * /crazyfire - Walk on fire!
 * /crazysmoke - Walk on smoke!
 * /crazymagic - Walk on potion splashes!
@@ -21,6 +31,16 @@
 * /crazyfeet admin - Display admin menu.
 
 ## Admin's Cmd's
+* /crazystorm <target> - Toggle crazystorm for target.
+* /crazyglobe <target> - Toggle crazyglobe for target.
+* /crazygreenhelix <target> - Toggle Crazygreenhelix for target.
+* /crazypurplehelix <target> - Toggle Crazypurplehelix for target.
+* /crazywhitehelix <target> - Toggle Crazywhitehelix for target.
+* /crazyorangehelix <target> - Toggle Crazyorangehelix for target.
+* /crazyyellowhelix <target> - Toggle Crazyyellowhelix for target.
+* /crazyredhelix <target> - Toggle Crazyredhelix for target.
+* /crazybrownhelix <target> - Toggle Crazybrownhelix for target.
+* /crazybluehelix <target> - Toggle Crazybluehelix for target.
 * /crazyfire <target> - Toggle CrazyFire for target.
 * /crazysmoke <target> - Toggle CrazySmoke for target.
 * /crazypearl <target> - Toggle CrazyPearl for target.
